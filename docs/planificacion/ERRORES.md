@@ -4,4 +4,6 @@ Fallos concretos **sin corregir**. Al corregir uno, se borra de aquí y se apunt
 
 **Gravedad:** 🔴 pierde dinero o datos · 🟠 comportamiento incorrecto · 🟢 detalle.
 
-Ninguno apuntado.
+| ID | Error | Área | Gravedad | Falta |
+|---|---|---|---|---|
+| E-01 | `ng build` de producción falla: el paquete ocupa 1,39 MB y el límite de `angular.json` es 1 MB | Compilación | 🟢 | Subir el límite o cargar PrimeNG por partes |
